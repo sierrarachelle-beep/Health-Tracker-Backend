@@ -1,4 +1,6 @@
-{
+{"engines": {
+  "node": "18.x"
+},
   "name": "health-tracker-backend",
   "version": "1.0.0",
   "description": "Backend for health tracker app with Google Sheets and Claude API integration",
